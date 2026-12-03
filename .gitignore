@@ -1,0 +1,9 @@
+.gradle/
+build/
+.idea/
+*.iml
+logs/
+run/
+bigHoleEnchantingConfig*.txt
+config list to generate.txt
+Bulk Enchanter Check.txt

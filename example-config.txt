@@ -1,0 +1,35 @@
+Example only: replace every coordinate with your actual farm locations.
+Each enchantment chest must hold fresh books already at maximum level.
+
+.bulkEnchanter set killPos 0 64 0
+.bulkEnchanter set anvilPos 2 64 0
+.bulkEnchanter set smithingTablePos 3 64 0
+.bulkEnchanter set anvilChest 4 64 0
+.bulkEnchanter set upgradeChest 5 64 0
+.bulkEnchanter set netheriteChest 6 64 0
+.bulkEnchanter set foodChest 7 64 0
+.bulkEnchanter set trashChest 8 64 0
+.bulkEnchanter set foodType minecraft:golden_carrot
+.bulkEnchanter set minimumCombatLevel 5
+.bulkEnchanter set limitedRunOutputChest 9 64 0
+.bulkEnchanter set trimEnabled false
+.bulkEnchanter set trimType minecraft:silence_armor_trim_smithing_template
+.bulkEnchanter set trimMaterial minecraft:emerald
+.bulkEnchanter set inputChest minecraft:diamond_pickaxe 0 64 3
+.bulkEnchanter set inputChest minecraft:unbreaking 1 64 3
+.bulkEnchanter set inputChest minecraft:mending 2 64 3
+.bulkEnchanter set inputChest minecraft:silk_touch 3 64 3
+.bulkEnchanter set inputChest minecraft:fortune 4 64 3
+.bulkEnchanter set inputChest minecraft:efficiency 5 64 3
+.bulkEnchanter addOutput silkPick minecraft:diamond_pickaxe 6 64 3
+.bulkEnchanter addEnchant silkPick minecraft:efficiency
+.bulkEnchanter addEnchant silkPick minecraft:unbreaking
+.bulkEnchanter addEnchant silkPick minecraft:mending
+.bulkEnchanter addEnchant silkPick minecraft:silk_touch
+.bulkEnchanter set silkPick limitedRunCount 12
+.bulkEnchanter addOutput fortunePick minecraft:diamond_pickaxe 7 64 3
+.bulkEnchanter addEnchant fortunePick minecraft:efficiency
+.bulkEnchanter addEnchant fortunePick minecraft:unbreaking
+.bulkEnchanter addEnchant fortunePick minecraft:mending
+.bulkEnchanter addEnchant fortunePick minecraft:fortune
+.bulkEnchanter set fortunePick limitedRunCount 7
